@@ -17,7 +17,7 @@ feeding a Logistic Regression classifier. It:
   which words or phrases pushed the score up or down, and by how much
 
 That last point is very important because a black-box "pass/fail" isn't good 
-enough when the score has to justify itself in an audit trail (like at Pakati).
+enough when the score has to justify itself in an audit trail.
 
 ## Requirements
 I used python 3.14 and the newest version of pip (26.2.1)
